@@ -1,0 +1,15 @@
+/target
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
+data/
+output/
+backtest/data/
+backtest/output/
